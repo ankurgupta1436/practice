@@ -8,7 +8,7 @@ for i in range(7):
             print(" ", end="")
     print("  ", end="")
 
-    # Print 4
+    # Print 6
     for j in range(5):
         if (j == 0 and i <= 3) or i == 3 or j == 4:
             print("*", end="")
